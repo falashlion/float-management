@@ -1,0 +1,16 @@
+{
+  // Scopes the Vercel serverless function in api/. The client and server keep their own
+  // tsconfigs and are built with an explicit -p, so this does not affect them.
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "noEmit": true
+  },
+  "include": ["api"]
+}
